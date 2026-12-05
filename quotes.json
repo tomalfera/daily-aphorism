@@ -950,5 +950,13 @@
     "source": "Journal",
     "tradition": "Transcendentalism",
     "date": "2026-12-04"
+  },
+  {
+    "day": 120,
+    "text": "You can cut all the flowers but you cannot keep spring from coming.",
+    "author": "Pablo Neruda",
+    "source": "Poems",
+    "tradition": "Poetry",
+    "date": "2026-12-05"
   }
 ]
