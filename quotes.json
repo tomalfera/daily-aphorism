@@ -974,5 +974,13 @@
     "source": "Tao Te Ching",
     "tradition": "Taoism",
     "date": "2026-12-07"
+  },
+  {
+    "day": 123,
+    "text": "A life is either all spiritual or not spiritual at all. No man can serve two masters.",
+    "author": "Thomas Merton",
+    "source": "Thoughts in Solitude",
+    "tradition": "Contemplation",
+    "date": "2026-12-08"
   }
 ]
