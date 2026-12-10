@@ -990,5 +990,13 @@
     "source": "Leaves of Grass",
     "tradition": "Transcendentalism",
     "date": "2026-12-09"
+  },
+  {
+    "day": 125,
+    "text": "The art of living is more like wrestling than dancing.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations",
+    "tradition": "Stoicism",
+    "date": "2026-12-10"
   }
 ]
